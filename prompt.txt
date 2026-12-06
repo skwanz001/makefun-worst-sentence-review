@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "The Worst Sentence in a Code Review" (u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f) — one line, the single worst sentence someone could hear in a code review, judged pairwise on whether it really is one such sentence, funniness, specificity about real review work, sounding like something a person would actually say, and freshness.
